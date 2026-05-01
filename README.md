@@ -1,0 +1,2 @@
+# Mygamez
+Only game
